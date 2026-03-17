@@ -1,0 +1,560 @@
+{
+  "id": "3640329e-be01-4049-bb53-1e423b7e5022",
+  "version": "2.0",
+  "name": "Ozon_test",
+  "url": "https://www.ozon.ru/",
+  "tests": [{
+    "id": "ffb35498-ccb3-44f2-926a-3a3375a00ba3",
+    "name": "AddToCard",
+    "commands": [{
+      "id": "fe5e3309-7788-4e08-ab95-c52ecec1035a",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.ozon.ru/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "69dc56ae-bc6f-4af2-b092-dc25532815a1",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1294x1440",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "afb9f9e4-9a43-4c9e-abce-c41eb79cc695",
+      "comment": "",
+      "command": "click",
+      "target": "name=text",
+      "targets": [
+        ["name=text", "name"],
+        ["css=.search_n9", "css:finder"],
+        ["xpath=//input[@name='text']", "xpath:attributes"],
+        ["xpath=//div[@id='stickyHeader']/div/div[3]/div/div[2]/form/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "19ffd6a1-1010-44f1-8a78-b02c914cff54",
+      "comment": "",
+      "command": "type",
+      "target": "name=text",
+      "targets": [
+        ["name=text", "name"],
+        ["css=.search_n9", "css:finder"],
+        ["xpath=//input[@name='text']", "xpath:attributes"],
+        ["xpath=//div[@id='stickyHeader']/div/div[3]/div/div[2]/form/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "мастер и ма"
+    }, {
+      "id": "230d26fe-90e0-4482-b26e-2c3982400231",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "name=text",
+      "targets": [
+        ["name=text", "name"],
+        ["css=.search_n9", "css:finder"],
+        ["xpath=//input[@name='text']", "xpath:attributes"],
+        ["xpath=//div[@id='stickyHeader']/div/div[3]/div/div[2]/form/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "${KEY_DOWN}"
+    }, {
+      "id": "728b749f-db8b-433c-bfc1-8cdc191fb70d",
+      "comment": "",
+      "command": "type",
+      "target": "name=text",
+      "targets": [
+        ["name=text", "name"],
+        ["css=.search_n9", "css:finder"],
+        ["xpath=//input[@name='text']", "xpath:attributes"],
+        ["xpath=//div[@id='stickyHeader']/div/div[3]/div/div[2]/form/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "мастер и маргарита"
+    }, {
+      "id": "5ec039a1-9b35-4d52-ac55-f5da69f7b97e",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "name=text",
+      "targets": [
+        ["name=text", "name"],
+        ["css=.search_n9", "css:finder"],
+        ["xpath=//input[@name='text']", "xpath:attributes"],
+        ["xpath=//div[@id='stickyHeader']/div/div[3]/div/div[2]/form/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "${KEY_DOWN}"
+    }, {
+      "id": "22c5576d-5626-45f8-921e-9d364df78f23",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "name=text",
+      "targets": [
+        ["name=text", "name"],
+        ["css=.search_n9", "css:finder"],
+        ["xpath=//input[@name='text']", "xpath:attributes"],
+        ["xpath=//div[@id='stickyHeader']/div/div[3]/div/div[2]/form/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "${KEY_DOWN}"
+    }, {
+      "id": "8839e3b7-13a1-4d7c-a782-78abb06e73d5",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "name=text",
+      "targets": [
+        ["name=text", "name"],
+        ["css=.search_n9", "css:finder"],
+        ["xpath=//input[@name='text']", "xpath:attributes"],
+        ["xpath=//div[@id='stickyHeader']/div/div[3]/div/div[2]/form/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "4a466c53-1c95-4aac-a318-1b49ac88d9c9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.tile-root:nth-child(1) .q4b1_4_0-a:nth-child(4) .tsBody500Medium",
+      "targets": [
+        ["css=.tile-root:nth-child(1) .q4b1_4_0-a:nth-child(4) .tsBody500Medium", "css:finder"],
+        ["xpath=//div[@id='contentScrollPaginator']/div/div/div/div/div/a/div/span", "xpath:idRelative"],
+        ["xpath=//div[5]/div/div/div/div/div/div/a/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Мастер и Маргарита | Булгаков Михаил Афанасьевич')]", "xpath:innerText"]
+      ],
+      "value": "",
+      "opensWindow": true,
+      "windowHandleName": "win4958",
+      "windowTimeout": 2000
+    }, {
+      "id": "4f6d0d53-0837-4cf7-a3fd-ebe03c5f9c20",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${win4958}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "947fcea5-f172-422b-88ee-d18d5434bd10",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.pdp_t7:nth-child(3) > .pdp_t9:nth-child(1)",
+      "targets": [
+        ["css=.pdp_t7:nth-child(3) > .pdp_t9:nth-child(1)", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7408be6e-5111-4f43-a921-b97fff13c6fa",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.pdp_h8a > .b95_3_4-a",
+      "targets": [
+        ["css=.pdp_h8a > .b95_3_4-a", "css:finder"],
+        ["xpath=//img[contains(@src,'https://ir.ozone.ru/s3/multimedia-1-8/wc100/8128758644.jpg')]", "xpath:img"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div[2]/div/div/div/button/span/div/div/span/div/img", "xpath:idRelative"],
+        ["xpath=//span/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cd020330-4523-489a-b693-0db28659bf8f",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.pdp_h8a > .b95_3_4-a",
+      "targets": [
+        ["css=.pdp_h8a > .b95_3_4-a", "css:finder"],
+        ["xpath=//img[contains(@src,'https://ir.ozone.ru/s3/multimedia-1-8/wc100/8128758644.jpg')]", "xpath:img"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div[2]/div/div/div/button/span/div/div/span/div/img", "xpath:idRelative"],
+        ["xpath=//span/div/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "76e1a589-4bc7-45eb-90d9-5b3745b7e226",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.pdp_ha8 .pdp_t1",
+      "targets": [
+        ["css=.pdp_ha8 .pdp_t1", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div[2]/div/div/div/button/span/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/button/span/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ab08ecef-2261-47a1-afc8-2a079bc783a1",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.pdp_ha8 .pdp_t1",
+      "targets": [
+        ["css=.pdp_ha8 .pdp_t1", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div[2]/div/div/div/button/span/div", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/button/span/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "acde052a-733f-440e-8d73-01af5e11dc70",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.pdp_t6 > .q6b3_2_0-a2",
+      "targets": [
+        ["css=.pdp_t6 > .q6b3_2_0-a2", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div[2]/div/div/div/button/span/div/span/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/button/span/div/span/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4786d186-47a3-48d2-96a4-94f77f15b6cb",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.pdp_t6 > .q6b3_2_0-a2",
+      "targets": [
+        ["css=.pdp_t6 > .q6b3_2_0-a2", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div[2]/div/div/div/button/span/div/span/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/button/span/div/span/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d3446a24-856c-4acc-9d6d-9bd7246591cf",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.pdp_ua4 .pdp_fa0",
+      "targets": [
+        ["css=.pdp_ua4 .pdp_fa0", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div/div[4]/div/div/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[4]/div/div/div/div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'В корзину')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "fe932232-0119-4922-a612-0d09038ee53a",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.pdp_ua4 .pdp_fa0",
+      "targets": [
+        ["css=.pdp_ua4 .pdp_fa0", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div/div[4]/div/div/div/div/button", "xpath:idRelative"],
+        ["xpath=//div[4]/div/div/div/div/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "57e14feb-3e80-4852-8cac-c2eb1e9ee0e6",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.pdp_f1a > .tsBodyControl500Medium",
+      "targets": [
+        ["css=.pdp_f1a > .tsBodyControl500Medium", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div/div[4]/div/div/div/div/button/div/span", "xpath:idRelative"],
+        ["xpath=//button/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'В корзину')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "78eaa801-3019-41f4-8c56-a18a9c4ca3ec",
+      "comment": "",
+      "command": "click",
+      "target": "css=div:nth-child(1) > .pdp_a0u > .pdp_fa5 .tsBodyControl500Medium",
+      "targets": [
+        ["css=div:nth-child(1) > .pdp_a0u > .pdp_fa5 .tsBodyControl500Medium", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div/div[4]/div/div/div/div/button/div/span", "xpath:idRelative"],
+        ["xpath=//button/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'В корзину')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "d88f23e5-f827-402e-8c29-2b4ae60c17c8",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=div:nth-child(1) > .pdp_a0u > .pdp_fa5 .tsBodyControl500Medium",
+      "targets": [
+        ["css=div:nth-child(1) > .pdp_a0u > .pdp_fa5 .tsBodyControl500Medium", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div/div[4]/div/div/div/div/button/div/span", "xpath:idRelative"],
+        ["xpath=//button/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'В корзине')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ced28705-ebda-4752-8bb2-c4f735d47e3f",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=div:nth-child(1) > .pdp_a0u > .pdp_fa5 .tsBodyControl500Medium",
+      "targets": [
+        ["css=div:nth-child(1) > .pdp_a0u > .pdp_fa5 .tsBodyControl500Medium", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div/div[4]/div/div/div/div/button/div/span", "xpath:idRelative"],
+        ["xpath=//button/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'В корзине')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b1ae0811-f30b-434a-a46a-248bbe447cf2",
+      "comment": "",
+      "command": "click",
+      "target": "css=div:nth-child(1) > .pdp_a0u > .pdp_fa5 .tsBodyControl500Medium",
+      "targets": [
+        ["css=div:nth-child(1) > .pdp_a0u > .pdp_fa5 .tsBodyControl500Medium", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div[3]/div[2]/div/div/div/div[3]/div/div[4]/div/div/div/div/button/div/span", "xpath:idRelative"],
+        ["xpath=//button/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'В корзине')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "ab3fe02d-c196-431c-9a1b-f1438b690405",
+    "name": "NegativeTest",
+    "commands": [{
+      "id": "13a8d102-81e9-4eff-aaec-df10b45ef8cc",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.ozon.ru/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2b203ccc-3f0b-4adc-b6f2-89968643a65f",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1294x1440",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "33d6accb-3c54-42c8-a29d-4fd5f48dff92",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cj01_1_1-a0 > svg",
+      "targets": [
+        ["css=.cj01_1_1-a0 > svg", "css:finder"]
+      ],
+      "value": "",
+      "opensWindow": true,
+      "windowHandleName": "win6077",
+      "windowTimeout": 2000
+    }, {
+      "id": "111bc41c-83b0-4555-95fb-5aa40e15d99a",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${win6077}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "09e60054-932a-4137-b9c8-1e5c490321f2",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.cj01_1_1-a0 path",
+      "targets": [
+        ["css=.cj01_1_1-a0 path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "63766d31-b6eb-46d5-a08c-980f82d676f2",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.cj01_1_1-a0 path",
+      "targets": [
+        ["css=.cj01_1_1-a0 path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "d349d612-812d-4917-a05e-6d8ff6aeace6",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.q4b1_3_2-a:nth-child(3)",
+      "targets": [
+        ["css=.q4b1_3_2-a:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='stickyHeader']/div/div[3]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/my/favorites')]", "xpath:href"],
+        ["xpath=//div[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'317')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "36209d33-128d-4281-87e6-64e85558a587",
+      "comment": "",
+      "command": "click",
+      "target": "css=.b25_6_0-b3 > .b25_6_0-a",
+      "targets": [
+        ["css=.b25_6_0-b3 > .b25_6_0-a", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[2]/div/div[2]/div[4]/div[2]/div/section/div/div/button/div[2]", "xpath:idRelative"],
+        ["xpath=//section/div/div/button/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3c242af2-2aa9-4352-bdc1-14a1c60e3a2b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.tsCompact500Medium",
+      "targets": [
+        ["css=.tsCompact500Medium", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div/div/div[2]/div[2]/div/div/section[2]/div[2]/div[3]/div/div[2]/div/div", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div[2]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "88e6d1a5-c56d-43ae-ae20-997af65b4b27",
+      "comment": "",
+      "command": "click",
+      "target": "name=Телефон",
+      "targets": [
+        ["name=Телефон", "name"],
+        ["css=.c15_5_4-a3 > .c15_5_4-a8", "css:finder"],
+        ["xpath=//input[@name='Телефон']", "xpath:attributes"],
+        ["xpath=//div[2]/div/label/div/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d2e455ce-45d5-454e-b5fb-65a23758c2aa",
+      "comment": "",
+      "command": "type",
+      "target": "name=Телефон",
+      "targets": [
+        ["name=Телефон", "name"],
+        ["css=.c15_5_4-a3 > .c15_5_4-a8", "css:finder"],
+        ["xpath=//input[@name='Телефон']", "xpath:attributes"],
+        ["xpath=//div[2]/div/label/div/div[2]/input", "xpath:position"]
+      ],
+      "value": "+1 23"
+    }, {
+      "id": "34655de7-c5c3-42cc-8c34-98de9d768eab",
+      "comment": "",
+      "command": "click",
+      "target": "css=.checkout_r5a > .b25_6_0-a",
+      "targets": [
+        ["css=.checkout_r5a > .b25_6_0-a", "css:finder"],
+        ["xpath=//div[5]/button/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f117d222-1a50-4193-b4e5-4e073cb6c13f",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.checkout_r5a > .b25_6_0-a",
+      "targets": [
+        ["css=.checkout_r5a > .b25_6_0-a", "css:finder"],
+        ["xpath=//div[5]/button/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "0f7a2f61-2ce8-4fbb-a806-57c6790d5897",
+    "name": "PositiveTest",
+    "commands": [{
+      "id": "104eee81-090a-4463-a027-7c07e18b7261",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.ozon.ru/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b6133729-aadc-4980-8186-f8a8b9c63e5e",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1294x1440",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7fcfd834-fc96-4aed-af80-3ce7e3b9bc3c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cj01_1_1-a0 path",
+      "targets": [
+        ["css=.cj01_1_1-a0 path", "css:finder"]
+      ],
+      "value": "",
+      "opensWindow": true,
+      "windowHandleName": "win8945",
+      "windowTimeout": 2000
+    }, {
+      "id": "961a878b-6138-4b5f-abe5-49782e37c983",
+      "comment": "",
+      "command": "selectWindow",
+      "target": "handle=${win8945}",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "97c27d34-19c9-42d3-baeb-c8cc5d85245d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.q4b1_3_2-a:nth-child(3)",
+      "targets": [
+        ["css=.q4b1_3_2-a:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='stickyHeader']/div/div[3]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/my/favorites')]", "xpath:href"],
+        ["xpath=//div[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'317')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "22d002f3-37e0-42ae-92f4-248284ed708a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.b25_6_0-b3 > .b25_6_0-a",
+      "targets": [
+        ["css=.b25_6_0-b3 > .b25_6_0-a", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[2]/div/div[2]/div[4]/div[2]/div/section/div/div/button/div[2]", "xpath:idRelative"],
+        ["xpath=//section/div/div/button/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d3a6a331-cde4-4aee-bd9d-1b9949ce029d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.tsCompact500Medium",
+      "targets": [
+        ["css=.tsCompact500Medium", "css:finder"],
+        ["xpath=//div[@id='layoutPage']/div/div[3]/div/div/div[2]/div[2]/div/div/section[2]/div[2]/div[3]/div/div[2]/div/div", "xpath:idRelative"],
+        ["xpath=//div[3]/div/div[2]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5e316dcd-0aff-48ec-bb52-a789ac84d3da",
+      "comment": "",
+      "command": "click",
+      "target": "name=Телефон",
+      "targets": [
+        ["name=Телефон", "name"],
+        ["css=.c15_5_4-a3 > .c15_5_4-a8", "css:finder"],
+        ["xpath=//input[@name='Телефон']", "xpath:attributes"],
+        ["xpath=//div[2]/div/label/div/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "09df58b6-7118-4329-8166-452304e234a5",
+      "comment": "",
+      "command": "click",
+      "target": "name=Телефон",
+      "targets": [
+        ["name=Телефон", "name"],
+        ["css=.c15_5_4-a3 > .c15_5_4-a8", "css:finder"],
+        ["xpath=//input[@name='Телефон']", "xpath:attributes"],
+        ["xpath=//div[2]/div/label/div/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c09a8b6e-9f31-4d0e-a4e3-5ad2d3e5d08f",
+      "comment": "",
+      "command": "type",
+      "target": "name=Телефон",
+      "targets": [
+        ["name=Телефон", "name"],
+        ["css=.c15_5_4-a3 > .c15_5_4-a8", "css:finder"],
+        ["xpath=//input[@name='Телефон']", "xpath:attributes"],
+        ["xpath=//div[2]/div/label/div/div[2]/input", "xpath:position"]
+      ],
+      "value": "+7 927 976 34 92"
+    }, {
+      "id": "8209fe62-95a6-45a1-91de-949128f17ad3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.checkout_r5a > .b25_6_0-a",
+      "targets": [
+        ["css=.checkout_r5a > .b25_6_0-a", "css:finder"],
+        ["xpath=//div[5]/button/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "6902bdb6-5b40-4b64-9db5-419cb3033818",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["ffb35498-ccb3-44f2-926a-3a3375a00ba3"]
+  }],
+  "urls": ["https://www.ozon.ru/"],
+  "plugins": []
+}
